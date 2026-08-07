@@ -13,7 +13,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cang-ge&show_icons=true&hide_border=true&theme=transparent&locale=zh-cn" alt="GitHub Stats">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cang-ge&hide_border=true&theme=transparent" alt="GitHub Streak">
 </p>
 
 ## 🛠️ Tech Stack
@@ -26,23 +26,12 @@
 
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/cang-ge/gematlas">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=cang-ge&repo=gematlas&hide_border=true&theme=transparent&show_owner=false" alt="GemAtlas">
-  </a>
-  <a href="https://github.com/cang-ge/zhisaotong-Agent">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=cang-ge&repo=zhisaotong-Agent&hide_border=true&theme=transparent&show_owner=false" alt="智扫通">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/cang-ge/2026-blog">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=cang-ge&repo=2026-blog&hide_border=true&theme=transparent&show_owner=false" alt="cangge.me">
-  </a>
-  <a href="https://github.com/cang-ge/bili_summary">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=cang-ge&repo=bili_summary&hide_border=true&theme=transparent&show_owner=false" alt="bili_summary">
-  </a>
-</p>
+| 项目 | 简介 | 技术栈 |
+|------|------|--------|
+| 💎 [**GemAtlas**](https://github.com/cang-ge/gematlas) | 双语宝石学知识平台 · AI 视觉内容审核 · 有效素材率提升 50% | VitePress · Vue 3 · TS |
+| 🤖 [**智扫通**](https://github.com/cang-ge/zhisaotong-Agent) | RAG 智能客服 Agent · 检索增强 + 多工具规划 | LangChain · LangGraph · Chroma |
+| 🗂️ [**cangge.me**](https://github.com/cang-ge/2026-blog) | 个人作品站 · 业内首创"仓库即数据库"无后端架构 | Next.js 16 · React 19 |
+| 📺 [**bili_summary**](https://github.com/cang-ge/bili_summary) | B站视频 → 转录 → LLM 总结 → 编辑级 PDF/Word | Python · Whisper · LLM |
 
 ---
 
