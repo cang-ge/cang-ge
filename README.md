@@ -28,6 +28,7 @@
 
 | 项目 | 简介 | 技术栈 |
 |------|------|--------|
+| 🌍 [**CrossBorder Copilot MCP**](https://github.com/cang-ge/crossborder-copilot-mcp) | 跨境客服运营 MCP · 证据检索 → 异常判断 → 双语草稿 → 人工确认建单 | Python · MCP SDK · SQLite |
 | 💎 [**GemAtlas**](https://github.com/cang-ge/gematlas) | 双语宝石学知识平台 · AI 视觉内容审核 · 60 个品种 · 70 项测试 | VitePress · Vue 3 · TS |
 | 🤖 [**智扫通**](https://github.com/cang-ge/zhisaotong-Agent) | RAG 智能客服 Agent · 检索增强 + 多工具规划 | LangChain · LangGraph · Chroma |
 | 🗂️ [**cangge.me**](https://github.com/cang-ge/2026-blog) | 个人作品站 · 采用"仓库即数据库"的无后端内容架构 | Next.js 16 · React 19 |
