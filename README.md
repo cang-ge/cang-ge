@@ -18,11 +18,9 @@
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <a href="https://github.com/cang-ge">
-    <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,tailwind,git,github,figma,linux&perline=9" alt="Tech Stack">
-  </a>
-</p>
+- **AI 开发** · Python、MCP、RAG
+- **常用 AI 工具** · Codex、Gemini、Claude
+- **项目技术** · TypeScript、Next.js、SQLite
 
 ## 🚀 Featured Projects
 
