@@ -13,7 +13,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cang-ge&hide_border=true&theme=transparent" alt="GitHub Streak">
+  <img src="https://streak-stats.demolab.com/?user=cang-ge&hide_border=true&theme=transparent" alt="GitHub Streak">
 </p>
 
 ## 🛠️ Tech Stack
