@@ -18,9 +18,20 @@
 
 ## 🛠️ Tech Stack
 
-- **AI 开发** · Python、MCP、RAG
-- **常用 AI 工具** · Codex、Gemini、Claude
-- **项目技术** · TypeScript、Next.js、SQLite
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/MCP-333333?logo=modelcontextprotocol&amp;logoColor=white" alt="MCP">
+  <img src="https://img.shields.io/badge/RAG-505D75" alt="RAG">
+  <img src="https://img.shields.io/badge/Codex-333333" alt="Codex">
+  <img src="https://img.shields.io/badge/Gemini-2860D0?logo=googlegemini&amp;logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/Claude-975236?logo=claude&amp;logoColor=white" alt="Claude">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Next.js-333333?logo=nextdotjs&amp;logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/SQLite-205275?logo=sqlite&amp;logoColor=white" alt="SQLite">
+</p>
 
 ## 🚀 Featured Projects
 
